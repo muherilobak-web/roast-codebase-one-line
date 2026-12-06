@@ -6,6 +6,7 @@ ROAST = "Your test suite is 94% mocks, so the only thing this codebase has ever 
 def main():
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if output_dir:
+        os.makedirs(output_dir, exist_ok=True)
         path = os.path.join(output_dir, "output")
     else:
         path = "output"
